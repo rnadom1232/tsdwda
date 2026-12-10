@@ -3,3 +3,5 @@ wrakaaaa = Silva
 pickydisco = n
 01CrashServer = tie
 zur_ski = tie
+ProjectPV_00 = kzen
+ProjectPV_02 = tie
